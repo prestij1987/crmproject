@@ -1,0 +1,5 @@
+                     # список установленных пакетов
+                 # информация о пакете
+pip install pandas   # конкретная версия
+pip install --upgrade pandas      # обновление
+python -m pip install requests numpy pandas matplotlib

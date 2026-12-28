@@ -1,0 +1,20 @@
+The key's randomart image is:     C:\Users\alex/.ssh/id_ed25519
++--[ED25519 256]--+
+|        o ..oo.  |
+|       + o ooO...|
+|    = . . o =.Xoo|
+|   o * . . o B.oo|
+|  o o o S + + ...|
+|   o o * = . .  .|
+|  o   o B E .    |
+|   .   . o o     |
+|                 |
++----[SHA256]-----+
+
+
+b3BlbnNzaC1rZXktdjEAAAAACmFlczI1Ni1jdHIAAAAGYmNyeXB0AAAAGAAAABBCgjUY9M
+jgx7i44U3vsLs9AAAAGAAAAAEAAAAzAAAAC3NzaC1lZDI1NTE5AAAAINNEa8924Sl8iGuJ
+EhSXY28mQoGJmQ/XF4aRyIEMZlffAAAAoEW0ANYsNUmViob+5W2XQBm2lOaEmLqDfY5LHZ
+eCo8cwJvWISlTSUAgrhJDLqwkhRYhRsdF/GhE6jLtIas9F67g019fVhVZvhYl/5Hu2Lrkf
+yqXYPIY6Lc02PDNt3uiBOG+MS8L6PWytYvU5N8p4AedcG4RGy+V2HEcXVZebJpLjKFJ7J2
+bHimljP1Ywholv+rxFGcT7ZThQEDLQa6Ftp+o=
